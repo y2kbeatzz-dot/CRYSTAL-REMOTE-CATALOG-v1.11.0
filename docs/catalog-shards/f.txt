@@ -3545,7 +3545,7 @@ fairy god mother|Z1m_|usr_295120d8-a205-4608-8621-874ff2db15d0|avtr_fdd163f0-b05
 fairy godmother|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_0828c0a5-ca08-4f96-9244-e216bda02bf2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_44823aff-5178-466c-a27c-ed1e6333b696/1/256
 fairy godmother|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_24cd9be2-3631-4550-9cd7-15e225246a80|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ec3bee3a-db3b-4550-85be-4299e57c981f/1/256
 fairy godmother|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_563742df-e77e-4b3e-95c5-c42d36c39611|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d9a7ffce-5a34-45a7-823b-9b952c3ff7c1/1/256
-Fairy Godmother|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_dd9e9ce5-6a88-4479-ae95-ea972126ec4b|VRCNDb|PC+Android|
+fairy godmother|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_dd9e9ce5-6a88-4479-ae95-ea972126ec4b|VRCDB+VRCNDb|PC+Android|https://api.vrchat.cloud/api/1/image/file_ccc46931-a514-40ff-bc6b-357a7eaaa4fd/1/256
 Fairy Idol IA|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_bce4d055-4f36-4f31-b145-8adff2ccb586|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_e22dbc49-c7a5-43e2-b532-15cf92482648/1/256
 fairy king harlequin - true form|C Y R U S V Z|usr_6b3cdba1-a37a-4da1-85cf-b7658ba45354|avtr_03e202d8-6601-4118-8396-e7c6dc5fce41|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b3500e33-396b-4271-881d-298166c2b969/1/256
 fairy liquid＃0199|Fairy Liquid|usr_03581567-b2ce-4d35-a006-e34144946ab5|avtr_506b0dbc-2bc5-4184-9384-d487cc741404|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a82d0a80-be57-4b77-b3ea-42f963f90f80/1/256
@@ -7646,7 +7646,7 @@ finx （brawl stars）|KitKatArtz|usr_1cc650e4-53d8-4765-a435-682d09b0b0ae|avtr_
 finx （brawl stars）|Craigthepc|usr_a42f55d3-cd10-42ce-b54c-2560b1fab750|avtr_ce05ec1f-80dd-4c1d-86ac-fb4e01bbb7e5|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0e7b9bb4-c53c-4eeb-8157-e4a2137ae9cf/1/256
 fiona|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_38a10dde-3ff1-4da2-9d37-4ad88ede697d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a701372d-f343-4a2d-a512-bf01f7726b61/1/256
 fiona|ThatNerdEnder|usr_2a5d0c49-ccd1-4232-861f-c5bb352d3409|avtr_619001af-4222-49bc-bdc7-952f99f0eaad|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2fe8d46e-c253-4d39-a06c-a7fb81affe36/1/256
-Fiona|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_6d5043ec-41d9-4131-8fbd-3457e81b4ce2|VRCNDb|PC+Android|
+fiona|cat123|usr_d508c92f-1b41-4508-9d39-a3682def9155|avtr_6d5043ec-41d9-4131-8fbd-3457e81b4ce2|VRCDB+VRCNDb|PC+Android|https://api.vrchat.cloud/api/1/image/file_0b667d6e-627e-426a-8f4d-37f5617c544b/1/256
 fiona|♡ Emchie ♡|usr_ef4500d4-22ac-4b81-81c7-2953bef558c8|avtr_83173c87-6d80-4085-aed8-7681217b57d8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_81724d34-cda2-40d9-8472-0444a90f981b/1/256
 fiona|DarthPika26|usr_1dd2d42e-9e22-4eff-8c6a-b4beee67dfcb|avtr_aa7db6ab-0a4d-4874-8a0a-d2e1d4c48d42|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8831723f-94c9-4d09-8eeb-3d29d7e0246e/1/256
 fiona|Kirch|usr_d1538593-ca49-4f11-83e4-c24a9b8bcf52|avtr_b6125ad2-4ca8-4cad-bbac-533ed1d1d3a8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_cd1eae76-1736-49a0-89ea-c81767eda35c/1/256
@@ -23909,7 +23909,7 @@ yosuke (broken)|Fyre-Fly|usr_4c8a18c5-1416-4e65-b739-9c8d01ad4daf|avtr_2c6176ed-
 You Know I Had To Do It To Em|FlareAI|usr_68b8a33b-0cd4-4963-9c69-76273ab1962d|avtr_6200e9bd-f052-49c2-9492-59a826d760ac|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_e8027647-e0b5-4699-9d62-93b4300bf311/1/256
 You know I had to do it to em|Flashvent|usr_3a3a87b4-7a50-4edc-a31d-19fe75b36e3f|avtr_cf4730f4-680b-4e91-945e-285be6b79f53|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2018-01-13_00-43-12.png
 you will be my girl my girl my girl myyy giiirrll|Floricidal|usr_08034a6e-0bfa-4579-8924-5ac07a039686|avtr_1f56bbf4-f9b3-4318-8c7f-104c9f8a7005|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_581022df-a62e-4a7b-b46f-3c162601c823/1/256
-you've heard of the black cat|fairy wings|usr_213ba649-e1e8-4ee8-899a-ae0816ab53c7|avtr_c703775f-c8c2-48ca-8bea-24c3b08b1c3b|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_135af549-b36e-4d9d-802e-b00dd1dfea41/1/256
+you've heard of the black cat|fairy wings|usr_213ba649-e1e8-4ee8-899a-ae0816ab53c7|avtr_c703775f-c8c2-48ca-8bea-24c3b08b1c3b|PAW|Unknown|https://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_135af549-b36e-4d9d-802e-b00dd1dfea41/1/256
 Young Elsa|Frieza PlayZ|usr_609844ef-3d5f-41e1-b857-08d8ce240803|avtr_0c4b7bf4-49cb-4cb2-95e5-8d03b0bebe68|VRCNDb|PC+Android|
 young fellow|femcel loser|usr_66c682a9-fa1f-40d6-b698-cd1d77c3c4d6|avtr_a1ba2bc1-7ed9-49d9-ac40-9bd35df81262|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e57117a1-72bf-400f-9307-4db4a54b9695/1/256
 young link （hw）|FoxyArtist14|usr_9a78aa03-59b9-4538-9f85-ec17b1b6125d|avtr_b86fa75c-e01b-4b85-b0bb-7f09266f4ef0|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0d0d32da-e134-4c72-ab7e-925c3df527ae/1/256
@@ -24359,7 +24359,7 @@ zzzxxxtestcustomophie|FreyaAvaTem|usr_e77ff292-2d60-4d28-b550-eb8c0601953e|avtr_
 ٭ frost （ new comer ） ٭|Levy xcx|usr_91272fd8-43d1-488c-9bcf-73f7da0198ce|avtr_b1cd29c0-3c1c-4f1f-b1dd-442bc1cef1cc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3ac81f84-58ad-4bfd-9c44-87e1dd3f37f8/1/256
 ٭ fubuki ٭|Levy xcx|usr_91272fd8-43d1-488c-9bcf-73f7da0198ce|avtr_f83c80ca-8b5d-46ae-b7c4-ec3692338740|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b2fa1439-87b0-4921-a674-9c6e1252e285/1/256
 ୨୧ clown v ୨୧|୨୧ ѕтɑяfɑll ୨୧|usr_82da8fbb-dc19-461f-a493-2993b876438a|avtr_50cbc494-d114-4835-813f-372244d7baf8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6437e210-26b4-4f8d-a4a6-5b5a2a46f03b/1/256
-୨୧ Franken Stein|sᴘᴇɴᴄᴇʀɪsᴛഒ·˖ ˸|usr_b05d4120-6ba4-4b5d-aa49-79d4ae898c9e|avtr_456d53c6-9d70-4c58-b4fc-779dcc69b1dd|VRCNDb|PC+Android|
+୨୧ franken stein|sᴘᴇɴᴄᴇʀɪsᴛഒ·˖ ˸|usr_b05d4120-6ba4-4b5d-aa49-79d4ae898c9e|avtr_456d53c6-9d70-4c58-b4fc-779dcc69b1dd|VRCDB+VRCNDb|PC+Android|https://api.vrchat.cloud/api/1/image/file_4da4dfd1-559f-420c-b057-2c1865e917a6/1/256
 ୨୧ j ୨୧|୨୧ ѕтɑяfɑll ୨୧|usr_82da8fbb-dc19-461f-a493-2993b876438a|avtr_4c3e722a-7231-4044-9407-4fbd02216e1a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_60a05f47-0572-4e59-acb7-5df92381718f/1/256
 ୨୧ n ୨୧|୨୧ ѕтɑяfɑll ୨୧|usr_82da8fbb-dc19-461f-a493-2993b876438a|avtr_064b688c-3b17-4589-8492-baa1ca996951|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9d7e1e7f-0db9-4a41-ad4f-5ff1fe6f308b/1/256
 ୨୧ niko panic au edit ୨୧|୨୧ ѕтɑяfɑll ୨୧|usr_82da8fbb-dc19-461f-a493-2993b876438a|avtr_9aaa2cdd-5693-4df3-af29-426e25d27775|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3c8ae874-ddb4-4d57-8783-574b8729e676/1/256
