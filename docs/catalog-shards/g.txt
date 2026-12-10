@@ -10862,7 +10862,7 @@ gns 105|105bank|usr_ea4bbc26-1046-4245-903e-e3904685a41b|avtr_0dbfe3b9-bebe-455f
 gnt|増田弾正|usr_b09d7c6e-7dfc-4e52-ab21-805f2310de48|avtr_c379e5fb-27e3-4804-ae22-19cb47bf9340|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6a2a16a9-73d9-4fde-9f6c-0fbde6b4f032/1/256
 gnt-0000 gundam 00 qan［t］|Endoblade|usr_9c99e0bf-e189-4e55-b2fe-a40659d60f52|avtr_534b73f9-e5a9-4f6e-89bd-88d583dff8af|PAW+VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ae4c30c2-e994-4b5d-be3e-0dd00e3d6bdf/1/256
 gnuckzo the great|Nonskiller|usr_8f7410b3-e16c-4600-8ace-4ed526e824f0|avtr_b3dce4cb-aeaa-42b8-b740-71897f55184e|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_470d7f4f-5e9e-4f27-9713-4ef489a3be2a/1/256
-gnvw|GuraNyan~|usr_e11923bc-6745-4e57-aa29-f8314bb2353c|avtr_d0c030c2-5062-4a66-bcd8-eaf6e88f911d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3abdcf1c-fa72-4921-8d01-ed6f6c698e3a/5/256
+GNVW|GuraNyan~|usr_e11923bc-6745-4e57-aa29-f8314bb2353c|avtr_d0c030c2-5062-4a66-bcd8-eaf6e88f911d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_3abdcf1c-fa72-4921-8d01-ed6f6c698e3a/5/file
 gnx-603t ＂gn-x＂|Endoblade|usr_9c99e0bf-e189-4e55-b2fe-a40659d60f52|avtr_4327caba-15da-451c-ac2e-bd0cbef1f1aa|PAW+VRCDB+VRCNDb|PC|https://api.vrchat.cloud/api/1/image/file_17b14cbf-ac50-4d26-9c33-48dcb372ca4f/1/256
 gny․sgt․hartman|~Juns~|usr_8df3de4f-2d8d-4d21-b4a4-b9bfe87e867e|avtr_d8f381df-5f15-43c9-9080-4c0e91c63e0a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_54f1a2c4-cc23-4209-9f65-030d7ad3b834/2/256
 go|dinosauce|usr_541f7977-8990-41cc-b83c-09b64054b841|avtr_109d8f61-4a54-4ca0-9dc9-463eb803b176|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_e6fca39d-34f5-4c0f-96c8-bda76ed1d215/1/256
@@ -13995,7 +13995,7 @@ govno ak 47|Number of Stars 08f4|usr_ac449388-a894-4281-ad57-af329c8508f4|avtr_4
 govno nakls|Zordak|usr_1dd2a1a7-dd82-46f0-b21f-da4efeef92b5|avtr_63e10c28-6a8c-439a-8d42-e5be68e50068|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2ad88df0-7875-43c8-903e-df41084e3847/19/256
 govnoebanoe|sad60y|usr_93def3f3-a620-4b85-ad0f-0d6edd5128a9|avtr_9e23440a-e235-4d04-adc2-1e80394cce6a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e4bb54b3-620c-4251-9b4a-e2f83437f283/1/256
 govnoemote|❋weetterby❉ 0c29|usr_79b468e2-160c-483d-a652-dc568d0a0c29|avtr_0e6169a6-56b0-4251-8869-48bc086cc549|VRCDB|Unknown|
-govworker slasher|Stormwind144|usr_181c416b-4b91-40e4-a42d-46e15787b566|avtr_f95a162a-8386-489c-b2d7-6c42e86f1eed|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6c30b73a-a4c7-4053-894c-f35736d4e9ae/1/256
+Govworker Slasher|Stormwind144|usr_181c416b-4b91-40e4-a42d-46e15787b566|avtr_f95a162a-8386-489c-b2d7-6c42e86f1eed|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_6c30b73a-a4c7-4053-894c-f35736d4e9ae/1/file
 gow - cog soldier （male）|Đeadlock|usr_544198ae-f346-449a-95f8-4deff64e1967|avtr_9a660030-5c08-49fa-84e2-087be057b4f8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fa10bf57-63ce-4135-bf07-dc372c00d15c/1/256
 gow 3: recruit clayton|xluke|usr_fea9c334-3841-42d2-ab21-46c5633684aa|avtr_72b60948-3135-4c20-9818-f88e965f52ab|VRCDB|Unknown|https://s3-us-west-2.amazonaws.com/vrc-managed-files/thumbnails/1365295994.thumbnail-500.png
 gow kratos|-MinxVR-|usr_0c64ec8c-dbb2-4241-8dbc-3c8625448952|avtr_57c56e27-f762-4117-84b9-0c57adb64e41|VRCDB|Unknown|https://api.vrchat.cloud/api/1/file/file_ad09c1b6-0daa-47af-8f64-4fb339e4222b/1/file
