@@ -171,8 +171,8 @@
 501st hamm|STΔTIC|usr_d1a64088-dd20-49e4-b5e0-71fe21ce3127|avtr_3bbc4db9-0ca6-4a97-83a3-dd224a6e415b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_38bd7cb6-88e9-450a-b02a-99c15de43559/1/256
 501st hardcase|STΔTIC|usr_d1a64088-dd20-49e4-b5e0-71fe21ce3127|avtr_f27f6594-fad0-4976-af21-c13ff4f81388|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b195953e-f8c3-4dd5-b042-aff2354d7f3f/1/256
 501st heavy|Dev Abyss|usr_200bd095-70d4-41c1-b8e0-eb0abea51759|avtr_5f87d071-05ad-4782-83d9-579c93cc9db2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7b8b6057-c58e-489b-a0ab-0bf9fc27a659/1/256
-501st heavy|~That One Guy~|usr_7c6ddb83-cd13-4c1b-a59c-04700b55bd6f|avtr_8f157418-d844-4110-b90f-07f98dc0e7a9|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_702937e1-655e-4952-8201-8c557b85c975/1/256
-501st heavy|STΔTIC|usr_d1a64088-dd20-49e4-b5e0-71fe21ce3127|avtr_e697e58b-fd1a-437d-8c61-299e02d8b269|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_44ff0e9e-51a8-48a4-9e74-19114760da13/1/256
+501st Heavy|~That One Guy~|usr_7c6ddb83-cd13-4c1b-a59c-04700b55bd6f|avtr_8f157418-d844-4110-b90f-07f98dc0e7a9|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_702937e1-655e-4952-8201-8c557b85c975/1/file
+501st Heavy|STΔTIC|usr_d1a64088-dd20-49e4-b5e0-71fe21ce3127|avtr_e697e58b-fd1a-437d-8c61-299e02d8b269|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_44ff0e9e-51a8-48a4-9e74-19114760da13/1/file
 501st heavy phase 1|GoldAutomaton|usr_1392a416-233d-4460-8a13-23c438eb9779|avtr_41ce5552-f606-4a7d-ad77-691a68d8646b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_54da503c-4f26-4f01-94fa-ee256b26dfc0/1/256
 501st heavy trooper|Watashi․02|usr_de015759-17f3-4754-82f0-f1329b9121f8|avtr_1188dd3b-e7b6-4c21-a355-2ad1be735095|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_250ded60-4e3f-4ff9-b651-b43a9d11785c/1/256
 501st heavy （improved）|Watashi․02|usr_de015759-17f3-4754-82f0-f1329b9121f8|avtr_cc1dfc1f-59c5-4da4-b322-e57460c501f0|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5fa2d5cb-ba12-4cf4-8d25-ae592c39cf78/1/256
