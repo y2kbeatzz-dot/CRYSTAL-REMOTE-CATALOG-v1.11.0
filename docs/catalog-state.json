@@ -1,13 +1,13 @@
 {
   "version": "1.11.0",
-  "index": 577,
+  "index": 578,
   "total": 787,
-  "last_seed": "we",
+  "last_seed": "wf",
   "rows": 350000,
   "added_this_run": 0,
   "processed_this_run": 1,
   "blocked_providers": [
     "AvtrDB"
   ],
-  "updated_unix": 1797404406
+  "updated_unix": 1797447541
 }
