@@ -2862,7 +2862,7 @@ MEOW - Zombie Cat 5|Zack_v1107|usr_1c15c6cb-7112-4c3f-b047-5764a5deedfc|avtr_07f
 MEOW - Zombie Cat 6|Zack_v1107|usr_1c15c6cb-7112-4c3f-b047-5764a5deedfc|avtr_165fffe1-e257-4f96-8725-bee2b5d54249|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_86eb2401-6978-4c35-a0f5-1e10d3538dfc/1/256
 meow5|ZeDivingPotatoe|usr_08afd0f2-c8c8-4da4-8138-fe029b2b4bb4|avtr_3c2f7ecc-f848-4da4-b617-eb6dfb7f4334|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/1593865953.thumbnail-500.png
 meowdy|zALPHAz|usr_2fecd6c4-0f8b-4924-a81b-c9390b88cf38|avtr_f4f1ab33-65d9-4a71-b787-e26c089138d1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6e132afd-460a-4dbc-81a3-6af0be980544/1/256
-meowjesty 1.0|Zenitha|usr_ad296d15-5c2c-4978-adb3-fabefe5f3461|avtr_c4ca009b-a048-4ddf-98c0-d51dba6e20c3|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fe0eea63-4223-456c-a031-ae28343266f3/1/256
+Meowjesty 1.0|Zenitha|usr_ad296d15-5c2c-4978-adb3-fabefe5f3461|avtr_c4ca009b-a048-4ddf-98c0-d51dba6e20c3|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_fe0eea63-4223-456c-a031-ae28343266f3/1/file
 meowz meowz|ɞ｜ZΞRIØUS｜ɞ|usr_bce18b7d-3cdc-4d13-8e57-67dce121246f|avtr_cca3c3fa-4840-4694-ba98-b2850aa456ff|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6c863706-8803-4841-8962-23467323479d/1/256
 mephiles fx|Zer0w|usr_2de38968-071c-42a3-b73e-2ef87a8dffbf|avtr_28bb4bcb-1e00-424f-a2d4-f0c0429e1e9b|VRCDB|Unknown|https://s3-us-west-2.amazonaws.com/vrc-managed-files/thumbnails/758953208.thumbnail-500.png
 Mephiles FX|Zer0w|usr_2de38968-071c-42a3-b73e-2ef87a8dffbf|avtr_588844b7-5431-4c7a-a35e-94acc919cdbc|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-09-13_15-03-16.png
@@ -3710,7 +3710,7 @@ rainbow nanachi|ZombiePrime|usr_c6b61b1b-d63f-4bde-b3f3-a09ad71c7a1a|avtr_1b32f2
 rainbow rb|Zock808|usr_26703263-b387-4fa7-b3b5-117f43abe554|avtr_02430bb4-7efb-4321-9388-10a970021da6|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fea7cf2a-ad83-4db7-a235-b434eadf0740/1/256
 rainbow rikkorchi|ׂZuky|usr_382e2e5b-8a39-4f0a-b0f0-618a2c4f68d2|avtr_a0b084fe-dccc-4a12-a53e-2f40d4e88b8d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e703cb31-c15f-4cb5-9b11-f76f9d0d27c6/2/256
 rainbow ssj|ZAWORLDO|usr_472ae058-e3df-4329-ac67-3de6a5279c59|avtr_f41755a8-725f-4516-aeb5-b378772762b5|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_c9ffa175-09a8-43fe-86fe-6ea75752f181/1/256
-rainbowjigglebirb|Zohro|usr_5011518f-1760-4bc2-bf58-3c94455cc898|avtr_db4539c9-ef31-4634-982a-f0c4a5148247|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a35aeee8-9ab7-4d60-aa1a-9b5871d4b78c/1/256
+RainbowJiggleBirb|Zohro|usr_5011518f-1760-4bc2-bf58-3c94455cc898|avtr_db4539c9-ef31-4634-982a-f0c4a5148247|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_a35aeee8-9ab7-4d60-aa1a-9b5871d4b78c/1/file
 rainbowman|♥«ZeroTwo»14|usr_8cb4f108-503c-4bc6-b764-025fa41284ec|avtr_a20f090e-13f3-4cf2-931c-3f588ad5c843|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a53dc241-2675-4849-a8ec-7e8b5b196bca/1/256
 rake|zATOMIC|usr_2367a163-d5fc-490a-a12e-1d669d044931|avtr_d667d6a7-b779-49ce-91a4-f6439ff63ef1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_c3422551-b6f9-41b7-8aac-7178ca1e45d9/2/256
 ralph - trotpr|Zack_v1107|usr_1c15c6cb-7112-4c3f-b047-5764a5deedfc|avtr_5cb2e96a-adfe-422c-b694-374957f3daf2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a0b9976b-0612-468f-ae0e-51d2a91e1145/1/256
@@ -8222,7 +8222,7 @@ zscsdfsfe|ReiDaPikoti123|usr_3f55c35b-b190-4d7a-8be8-6e745e66380a|avtr_75fdd186-
 zsdadfdr|on9|usr_69d65d69-54ce-44b4-8839-d7d519fa5da8|avtr_7e2b1717-1927-4682-8d68-fcceb0689998|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/1069290965.thumbnail-500.png
 zsdcv|weso111111111111111111111111|usr_62546c4f-5f9f-4cec-8e0b-4081e9e69d35|avtr_7aa5b4c4-f686-4825-b821-1e070581c453|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_1d8e78f7-1915-45f0-94c0-a9e9f3e07d13/1/256
 zsdhg|qwesa|usr_8333ed40-18b6-4eaf-8619-de1063477f67|avtr_79813bd0-6b89-48dd-a3d3-dc3ee24accb3|VRCDB|Unknown|
-zsfn7h4tmnczswj9|MyAvatarCarrier|usr_584e1292-781a-4321-854e-88707d5754f4|avtr_af26090f-e834-4892-8e7a-db53a9335f31|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ec9078d4-3887-417d-9b9d-8390cd5e1631/7/256
+ZsFn7h4tmNCzSWJ9|MyAvatarCarrier|usr_584e1292-781a-4321-854e-88707d5754f4|avtr_af26090f-e834-4892-8e7a-db53a9335f31|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_ec9078d4-3887-417d-9b9d-8390cd5e1631/7/file
 zsfsaegaerhaerthutrhtaeh mk2|_Mrs.Pickle_|usr_259ed3c4-25ce-417d-8a66-bbcdaefeff50|avtr_de2c2c51-3d47-440d-a911-6db5003abd4a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2c670aa1-a442-4edf-b92d-81dfd10dfb86/2/256
 ZSide is a Fat|~Alastra~|usr_1470b54e-be75-4368-b672-62048ebc3fc2|avtr_102356a6-9ec4-4775-9d7a-31990ef62b17|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_7559a7da-ab05-48e5-a5a0-03b195d2fb89/1/256
 zsl-92|rosewood0301|usr_e3670d3d-c887-483e-8a9d-dbdb7fdb610e|avtr_c17f5d1f-9dd1-4073-ab22-8db843d931d1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d134aaa4-02ec-46d5-9f19-cf6491ee807b/1/256
