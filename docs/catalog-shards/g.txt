@@ -2554,7 +2554,7 @@ comfey freddy|Glamfreddy4|usr_db9166c5-d1b0-446f-b5c3-39d1aaa1b6c4|avtr_0a3c965a
 comfy|G A N G|usr_c9583448-823d-4dd9-b00b-20e5bb894cbf|avtr_db4b920a-a1e5-4f43-aff2-744f2495fcad|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a7a82cb1-6669-4e86-bf71-1a3011172bfe/1/256
 comfy|G A N G|usr_c9583448-823d-4dd9-b00b-20e5bb894cbf|avtr_dc5d3277-84ab-4776-9ba6-c1e67e6d0047|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0cf3c480-0098-4a72-bf97-9ddb98ad287d/1/256
 comfy melanie|Gigi_Mera|usr_4a607c85-2fd5-4daa-ae6b-bd4b809c86e9|avtr_90d18061-e9ce-4528-9cc0-d79bdb7229bd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_43de2bbb-3e47-405a-b16a-f0d968a41d99/1/256
-comfy meowskulls|gayfellas|usr_79a57c88-7b18-4548-a20d-d8fe8d987c83|avtr_0ce0e686-5a04-46b4-bd44-f817cdc6e193|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_c6114c3d-62ee-4bf9-a14c-1f05b2e6882d/1/256
+comfy meowskulls|gayfellas|usr_79a57c88-7b18-4548-a20d-d8fe8d987c83|avtr_0ce0e686-5a04-46b4-bd44-f817cdc6e193|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_c6114c3d-62ee-4bf9-a14c-1f05b2e6882d/1/file
 comfy neko|Gremlen|usr_8d156558-ccd8-4c5c-98d5-059f04cf5826|avtr_bacc97ea-015f-4186-a402-4c378afc3dd8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_84addcac-b909-4d0e-bb32-ad2c774cece2/1/256
 comfy ravie|gayfellas|usr_79a57c88-7b18-4548-a20d-d8fe8d987c83|avtr_1f55fc9f-8d3e-46b2-a620-e02393fd9b8f|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2728fa53-ffae-4d67-9ebd-9ac6afcec61e/1/256
 comfy ukon|grunga|usr_24915046-2b0a-41b8-890b-9c7872cfe936|avtr_adae5d35-001f-48a3-bd6f-5fa4ce7fc455|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_c49dac23-5337-45d6-92ce-ccb2d1efd692/3/256
@@ -14277,7 +14277,7 @@ graduate meiko x|Кagamine Len|usr_742f8201-a3ee-4ded-955e-3f265b71ca2b|avtr_cde
 graduation|Awayv|usr_181e48b3-47e8-4f4c-a7e5-fea018c7e994|avtr_d96d49d4-1d90-40e2-be3c-a5f26d0f6370|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_925f33ad-e5d6-4dca-8e7d-8f5edaf75b30/1/256
 Graf Zeppelin (db)|Bismarck|usr_713326ce-dcde-44ca-89fe-c4d6424f66c6|avtr_59f8e096-edf5-4a49-b8e7-da7149381486|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_5b03cbe6-12d7-4a94-8150-7c44dcb596b0/1/256
 Graf Zeppelin AZ|MAHO_nishizumi|usr_3c229277-f135-4756-9831-192a3f7bbd48|avtr_555e3ea4-8305-4dc3-a469-f551fc3faaeb|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_bc97de46-4a93-487f-9a40-f14fcd22552b/2/256
-graf zeppelin smooth shadows with outlines|My name is CURT|usr_950b88fc-2155-449d-8a7c-dbc6b507cd90|avtr_bfec131b-9c8e-446f-aceb-ebc10afdafba|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3b88f5d7-42c4-4d82-aa95-0ae32bf4c0c3/1/256
+Graf Zeppelin Smooth Shadows with Outlines|My name is CURT|usr_950b88fc-2155-449d-8a7c-dbc6b507cd90|avtr_bfec131b-9c8e-446f-aceb-ebc10afdafba|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_3b88f5d7-42c4-4d82-aa95-0ae32bf4c0c3/1/file
 graf zeppelin toony|My name is CURT|usr_950b88fc-2155-449d-8a7c-dbc6b507cd90|avtr_3d081d75-a3a6-418b-aad2-dc90cb0b7ccd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_75321057-7797-4cc8-bdc2-c4dc5f39a5a5/1/256
 graf zeppelin w/outline|haddsman|usr_05bcdc95-6897-4400-a084-68b4fa60a84c|avtr_01b60d44-c57a-4570-84dd-b592805f07ee|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fc043d5c-f772-485c-8447-ac604fbf0393/1/256
 graf zepplin|Freyna|usr_80d7d97c-35fd-4356-b653-2eb79ee6f936|avtr_4fbb64ef-546f-407e-a537-550241e8bf93|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/1596273464.thumbnail-500.png
@@ -15910,9 +15910,9 @@ groovr-egirl1-elf|imagenix|usr_e445fb5e-6c58-4c8c-af62-f90af98ae7e9|avtr_ab65170
 groovr-egirl2-redhood|imagenix|usr_e445fb5e-6c58-4c8c-af62-f90af98ae7e9|avtr_7cb8d0f0-387b-4a05-a447-c147627c0a8e|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5409efa2-077a-4afe-8398-ac9e60807664/1/256
 groovy|Felix X|usr_27f0ea55-5459-41b1-9cdc-576e9d99084b|avtr_2a80ae78-aa1b-4dea-8e8c-e2e1345a9d7c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2be53d06-6558-4802-b5c5-de4459c408b9/2/256
 groovy christmas ［private］|SinyaSmiles|usr_295e4721-cdf0-4bce-8442-7521037ffa0a|avtr_46e62932-5d9e-4cce-a42a-c3b1b1038032|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e7104690-3a6c-49ad-9079-76f526e56aa6/1/256
-groovy glowstick grinlin|binny_|usr_a81bf6c5-dc7e-4918-9e32-fa84593017ed|avtr_722c588f-b6cc-4a12-83d6-1178fb1e111d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_01891e3a-e59d-4c12-9d0d-6084661b0c3e/1/256
+Groovy Glowstick Grinlin|binny_|usr_a81bf6c5-dc7e-4918-9e32-fa84593017ed|avtr_722c588f-b6cc-4a12-83d6-1178fb1e111d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_01891e3a-e59d-4c12-9d0d-6084661b0c3e/1/file
 Groovy Grandma|Vintage_Vinnie|usr_56f4fe49-cbd4-4e51-b390-d3ac719a217c|avtr_b1cdd18a-904f-4933-9899-b5c559b7b667|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_9dff0fc5-dadf-47df-84d8-cec362c09c1e/1/file
-groovy grinlin with glowsticks|binny_|usr_a81bf6c5-dc7e-4918-9e32-fa84593017ed|avtr_07d9bd9c-9cd2-4e4a-989b-b2bb58b6be3d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0c4c8f7a-8b50-4cac-a61e-9affa3c2568d/1/256
+Groovy Grinlin with Glowsticks|binny_|usr_a81bf6c5-dc7e-4918-9e32-fa84593017ed|avtr_07d9bd9c-9cd2-4e4a-989b-b2bb58b6be3d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_0c4c8f7a-8b50-4cac-a61e-9affa3c2568d/1/file
 Groovy Impim （Alt Textures）|zxthecool|usr_9506d1c3-543a-4965-86a1-fe8ead183f9a|avtr_b1dd48e6-94a4-4cbd-bc0a-898b6e0fc7dc|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_779ca544-719a-4135-ae8c-c5e6d525d135/6/file
 groovy nagito|FoamHandSoap|usr_b6122566-6740-477d-8662-7db2de64add5|avtr_79989a1b-cd80-4e59-ab64-805041ecccf6|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7215264e-439f-4eff-9d7a-dad0bc3b9c1c/3/256
 groovy swing spider-man|JT IRON|usr_217533cc-dff7-445f-8686-7bf27f8f9d4b|avtr_1e888757-6e66-43d7-8f30-803f59d46fac|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ad07814b-c8ba-47d7-89e7-87589c6f0acd/1/256
@@ -17770,7 +17770,7 @@ gworl boss|DuckTalesWoo-oo|usr_f9988e26-af96-4816-857d-d4ec4785d993|avtr_dbea11f
 gwr 1400 class|djhoo98|usr_406f2599-7869-488d-b452-477d8d10fad1|avtr_c33697e1-54fe-4f03-9d26-c97d9a7a8cdb|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6b6bd3a1-8c2b-402c-b303-a0c8dcc9997a/1/256
 gwr 5700|REAL FREDDY236|usr_3af93955-8f00-44c2-b0b3-f0d4037359ac|avtr_68672c06-4501-41bb-bef5-c76fe117d2f7|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3924439c-dc54-4800-bf58-62d40b7495ac/1/256
 gws airforce recruit|FlobySop64|usr_9dfa019a-47de-492b-b992-6baec6bc1865|avtr_775b7d1f-8286-421f-bbbc-40b13cc2f0b4|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b7a5dc89-133e-4081-82c3-d95ab9d5c59c/1/256
-gws master sergeant|TheBlackSenpai|usr_3b786c94-1e61-4d46-990c-914612e7eb17|avtr_3dc35719-8f70-4909-8bc5-fec56414caf7|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2c039fc9-9292-4038-ba1d-ec2a757ae7b0/1/256
+GWS Master Sergeant|TheBlackSenpai|usr_3b786c94-1e61-4d46-990c-914612e7eb17|avtr_3dc35719-8f70-4909-8bc5-fec56414caf7|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_2c039fc9-9292-4038-ba1d-ec2a757ae7b0/1/file
 gwt lamentation|ButterGlue|usr_ddb2e571-7d72-44da-8343-daa710b80178|avtr_5941ed0e-7315-48d3-b098-b1888b5c3fcc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_1ca87878-315d-4f18-acc9-6fa2e11e80a4/1/256
 gwuh|Deer`|usr_a6b35e70-0224-42bf-8ec6-b71d205cc92c|avtr_5d4c3162-85a1-4366-a8f3-ffa0250dce71|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8ed11fe0-ec6e-4994-8b05-c0b2249ab8d3/1/256
 gwyn|EdLovecraft|usr_614a6b7f-7087-405d-98b2-ff6cb10205e0|avtr_8b0a37df-ee2c-49fc-95b1-4619d6440cbc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_404ba941-7ca9-4184-bc27-5bbffafac9a2/1/256
@@ -22354,7 +22354,7 @@ pzf․ 3 test|Gwemlinǃ|usr_fa0cfb4f-f61b-4885-a58e-04a78e5a43f8|avtr_bd2da5a2-f
 P․AI․nter|GLaDiN|usr_f8ed82e5-0d50-48d9-a387-750560319f06|avtr_8654531b-46ac-4838-9276-22ea6bb64991|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_04ab388d-fa87-4aaf-959d-86307163f1d6/1/256
 q cu|Gustavo_Muller|usr_3082e48e-dc0a-475c-9b82-2a09f229ab37|avtr_659ecac3-7716-4a28-a90b-4bb02ba8c5ba|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_768e3308-119b-4ea2-bacc-28c83a84208c/1/256
 q gato gis|-Gis-|usr_85b93b15-3b62-42cd-b449-1aa398f9a1e7|avtr_146620f2-ff89-4b75-8285-af09f3259f4f|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d6e18f4f-ea9a-4b3d-aeb0-cdfb404da55c/1/256
-q2313qwsda2|GrimLord|usr_887cf01d-febd-4465-983c-e8cfb50d22c2|avtr_8b4c2af4-2897-49a0-b2a8-a2bab897fcb6|VRCDB|Unknown|
+q2313qwsda2|GrimLord|usr_887cf01d-febd-4465-983c-e8cfb50d22c2|avtr_8b4c2af4-2897-49a0-b2a8-a2bab897fcb6|VRCDB+VRCWB|Unknown|
 qasd1234asd123asd|GrimLord|usr_887cf01d-febd-4465-983c-e8cfb50d22c2|avtr_ecadfb33-a0f9-4383-b28a-50a8039e3430|VRCDB|Unknown|
 qbye|G L Λ Z Σ|usr_848241bd-e779-4384-b67b-62c5c6123ec7|avtr_755f3a0b-a17b-4354-9408-58aeaa028a86|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_1098cd65-5cf2-4361-9c88-6d61b932e13b/1/256
 qco getz 212th|G3TZ159|usr_d49a0dac-03b1-4d80-adbc-ba1a3b05ef28|avtr_b5f46e32-a446-456f-862f-f55b228764a9|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_024a6f30-42f5-4638-abfb-cbfaaa29f010/1/256
@@ -25321,7 +25321,7 @@ Willem Dafoe is somewhat of a scientist himself|GuusDeKroon|usr_4e2f4146-32cc-4a
 william afton|Gooner Esq|usr_615c5519-0f05-4add-9489-765dc72a8e8d|avtr_428eea10-7be6-4065-abe8-989f8364c9e2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_74c0ae4b-5f5f-40fb-bc42-de1261167285/1/256
 willy wonka|GalaxyLevi111|usr_3deb1542-ccbc-4b35-874e-35635360f98f|avtr_cc9f5114-d261-4825-9edf-2ec05b841c53|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7b05fec0-110d-44ad-b5d2-ad89752e1eef/1/256
 Windows 95|Gun Done Chek|usr_96da9e79-fdf5-4dff-bd22-a6fe54ebaed9|avtr_7da0f0f6-9149-4e09-b3cb-732aa829cb49|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_e60b1fac-a702-4112-8c46-d104e2902018/1/256
-Windows 95|GHOST M82A1|usr_de93f1fe-537f-46bc-b90c-8eda11b28d60|avtr_94b6d746-205f-447b-88d1-59f052a5b25c|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-12-17_13-34-38.png
+Windows 95|GHOST M82A1|usr_de93f1fe-537f-46bc-b90c-8eda11b28d60|avtr_94b6d746-205f-447b-88d1-59f052a5b25c|PAW+VRCDB+VRCWB|Unknown|https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-12-17_13-34-38.png
 wingman|Goldsaga|usr_5206080f-c5f3-4271-9bc8-3235c1742ee3|avtr_0721682b-2357-4448-afc5-7045ac1890dd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b590b872-6765-4902-8463-a11f259563f7/1/256
 wings43|ggpeimary|usr_af5b716a-96dc-41a5-87f1-163dee5c5914|avtr_603680bf-3798-411d-a907-01a527e5721d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_baa3a797-7275-4cc0-ad1b-a5e921e9183f/1/file
 winne the chud|GAPE_ HORN|usr_30985e84-ee03-4a1f-bef0-ec18a224c8be|avtr_5699d866-c67f-4da4-b302-f03f84279308|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_92e0ac30-bb39-4aac-85f9-db85282ef970/1/256
@@ -26173,7 +26173,7 @@ zzzzk|GrimoireHEART|usr_463f2798-cfe1-47c9-84fc-a3dc4e5ba724|avtr_4b68a843-e7ed-
 （good） chief|DΔr̶k̶ T̶r̶a̶p̶|usr_fa26b726-dd40-42bd-93de-96c6e4741b6d|avtr_5771e939-7b5b-4c54-899b-160129a29482|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5a9c79a8-5194-4d48-bc47-1c445fd9851c/1/256
 （guapkidd） （reupload） （fixx） pc ＆ qu|Souls333|usr_eff74038-7de8-4d42-9558-6387374354a2|avtr_6bc6a7f2-99ec-4bf9-8e0f-00eb5dd6d910|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_52145d96-d5b3-4889-b7c8-dd740f672c04/1/256
 （gwoopy v2）|-Wispur-|usr_2a3c4769-d818-4574-aace-b33f9ffff054|avtr_36b62171-6bcd-4b04-bf48-7f4e74c2e59e|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f1f08a5e-4abc-4488-bab3-a3bd06c09319/1/256
-（gws） army recruit|FlobySop64|usr_9dfa019a-47de-492b-b992-6baec6bc1865|avtr_108df7bf-fc6e-45e0-8979-42178a3b7483|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_021143ae-7ffb-4573-9dc9-faccbb0f955e/1/256
+（GWS） Army Recruit|FlobySop64|usr_9dfa019a-47de-492b-b992-6baec6bc1865|avtr_108df7bf-fc6e-45e0-8979-42178a3b7483|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_021143ae-7ffb-4573-9dc9-faccbb0f955e/1/file
 （gym） deku|Tizɞ|usr_407855c6-9d22-4c38-b1e3-ead09599abcb|avtr_9e340d3c-903d-4d63-a7cb-2355a22c8111|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_eb7974f8-0e70-4835-b9ef-2cf332a757b8/1/256
 （g․e） rx-78-2|DeathopeLangley|usr_d75dbe6f-eb92-4cb1-97d4-36513f248005|avtr_9d3ac299-2b35-4e53-956d-c85ed7eb9f07|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_94096642-70e5-449e-8b3b-fe9f1df28be1/2/256
 （lc⁄lor⁄limbus company） queen of hatred|God Of Why|usr_ae1fcb2c-21b5-4aaa-b91f-06f1cd9bf22f|avtr_5304d5db-35b2-4b8f-ae38-f673b9c44e88|PAW+VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b5d89097-795e-4d01-8255-73528053abb3/3/256
