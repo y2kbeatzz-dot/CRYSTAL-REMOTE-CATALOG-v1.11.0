@@ -1527,7 +1527,7 @@
 2a7sd_behindcamera180_public_fix|84|usr_6038d3c9-e54f-4022-921b-81d915339aa1|avtr_27e22d57-f547-4240-be53-076b43b6358a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_bf648c98-0d3c-4f36-97fa-836613f58dc2/1/256
 2a7sd_s84behind_antimotionsickness_publicforfriends_v3|84|usr_6038d3c9-e54f-4022-921b-81d915339aa1|avtr_81e0a24a-4b3c-43d0-8335-4e2bdedca019|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_033a93f9-3dff-42ba-8ca3-134d0d5ebdbf/1/256
 2a7sd_switchc180public_v2|84|usr_6038d3c9-e54f-4022-921b-81d915339aa1|avtr_4482e680-871c-48b9-b847-7229aab90fe2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9710db65-48f1-4327-82fb-19443e80df09/1/256
-2a7sd_viewposhightfix_public_v6|84|usr_6038d3c9-e54f-4022-921b-81d915339aa1|avtr_a1389195-d521-4355-960b-57b8938a4a50|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6e80effd-2399-40f6-9839-8e6bfddaac25/1/256
+2a7sd_viewposHightFix_public_v6|84|usr_6038d3c9-e54f-4022-921b-81d915339aa1|avtr_a1389195-d521-4355-960b-57b8938a4a50|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_6e80effd-2399-40f6-9839-8e6bfddaac25/1/file
 2a7soq tiny|Spyguy007|usr_063c30ea-3725-4f6b-88ee-bef64dd6f7cb|avtr_333cba44-fdf2-4f84-b1cc-c8ab1a68c9e1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7a8cd163-95a8-4225-8244-73b2a1a1c607/1/256
 2a7soq tiny green|Spyguy007|usr_063c30ea-3725-4f6b-88ee-bef64dd6f7cb|avtr_94cf8515-ed1f-47fa-8c3f-27c64489f330|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fd2194c0-d287-493a-8562-720dfcdaf5f1/1/256
 2a_7_china|tripton|usr_2a7a54ba-3ec5-4f36-a2b4-7f149c22d880|avtr_fa239240-04c5-499a-931a-63cd99446a7b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_608b503b-9509-4a43-8740-75d13b1595e8/1/256

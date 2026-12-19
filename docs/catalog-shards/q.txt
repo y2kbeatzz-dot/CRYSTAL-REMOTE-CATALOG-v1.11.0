@@ -890,9 +890,9 @@ orange heart robot mask|Quasarsfm|usr_61fb6c4e-2bd8-4dae-8ca3-a9502697abc2|avtr_
 orange murloc|QueenOfMurlocs|usr_2e3159fe-41f6-4339-8737-8ea6b8f0065f|avtr_16d264a2-066e-43e2-897e-5bb920a53698|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_bdd1e058-fd09-462f-8af8-d1697388b78d/1/256
 oreoǃ~|qngx1|usr_2df1f580-ab41-4bfd-8da6-7f2b62888f88|avtr_d13db569-2852-4be1-bbc0-203096eeb8e9|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d086df87-d921-4aa0-924c-f06af6cc1a46/1/256
 Otonashi Ayana|Qzaa|usr_82aac458-92aa-452e-8975-bfaee0d7dfe1|avtr_c3e0e06c-f3df-4531-93b6-4730e2e3da22|VRCNDb|PC+Android|
-overalls snowpaw （candy）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_78a89ef5-7418-4b2e-b779-3089e778952c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2c680c56-00c7-4ac9-9d82-9255bbf0f284/1/256
-overalls snowpaw （hearts）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_3f9820e6-5fa0-4b69-abcb-fdc3d9ee0f1e|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_723a126a-d9a2-4106-b002-39a722d6ee88/1/256
-overalls snowpaw （polka dots）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_788b1b49-237f-4d0e-8ccb-099a5cb08ddc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_770eaff9-f30c-4433-937a-a8051a17ea7b/1/256
+Overalls Snowpaw （Candy）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_78a89ef5-7418-4b2e-b779-3089e778952c|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_2c680c56-00c7-4ac9-9d82-9255bbf0f284/1/file
+Overalls Snowpaw （Hearts）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_3f9820e6-5fa0-4b69-abcb-fdc3d9ee0f1e|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_723a126a-d9a2-4106-b002-39a722d6ee88/1/file
+Overalls Snowpaw （Polka Dots）|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_788b1b49-237f-4d0e-8ccb-099a5cb08ddc|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_770eaff9-f30c-4433-937a-a8051a17ea7b/1/file
 Overwatch 2 - Adventurer Tracer|Queen Blue|usr_65e9833e-b155-4d29-a698-4ad24b9698e6|avtr_b530db5a-a97a-4b5e-96b5-5e536e94be0d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_63c20aac-9c99-4b39-b6bc-df798b1b83f1/2/file
 overwatch 2 - juno|Queen Blue|usr_65e9833e-b155-4d29-a698-4ad24b9698e6|avtr_9a070d6f-17a8-4758-b29b-8b1c4b09378b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5161d1b8-5853-43dd-9092-f7b1914e3438/1/256
 P-Go Trainer|Quakethorn|usr_48a29483-f643-4520-a317-338816e00574|avtr_149f65a1-2cb9-4e3a-8f4c-1b2c8b2055f6|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_11bac79e-b837-4fb8-9dd1-118dced422ea/1/256
@@ -2608,7 +2608,7 @@ qwop|Sonitz|usr_843169b0-1186-4d12-bae5-eb328f2b1e9c|avtr_d5494c03-c834-435a-b71
 qwoptest|wowqwop|usr_0736cc6c-2578-4cf0-b67c-1c38a109e491|avtr_c5ecd9ea-b98a-427c-905f-50af4ec4eed0|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b2f36784-2b6a-43ad-8763-f532c0ef526c/1/256
 qwoso v.0,1|Qwoso|usr_9405da5e-36ed-4b39-aeb8-95c18179724b|avtr_7af44c5f-0cca-45ec-ab14-0c2fda03fe7a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e2af0f50-1909-4666-b017-35c9edbeaa27/1/256
 qwoso v.1|Qwoso|usr_9405da5e-36ed-4b39-aeb8-95c18179724b|avtr_5ab1b8fe-b0de-4304-a43a-854a7df9d855|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8a190a72-ca93-4faf-aa9c-293b8d652e87/1/256
-qwp|ShinoaNhe|usr_9a43998c-99c6-4a8c-b830-59a29b67bbd3|avtr_31bd55bc-6893-4604-9cba-e35a6a9589da|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b1d163cc-7373-4493-9368-263dae57bb24/1/256
+qwp|ShinoaNhe|usr_9a43998c-99c6-4a8c-b830-59a29b67bbd3|avtr_31bd55bc-6893-4604-9cba-e35a6a9589da|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_b1d163cc-7373-4493-9368-263dae57bb24/1/file
 qwq|レミリア|usr_3bb0d698-9b19-4e63-9ee5-b0cc33fbe0f2|avtr_0a0c2557-04d0-4a7b-b926-5c95b5730519|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e91c6fdd-0b46-4953-8a7e-56ea9ec324f0/1/256
 qwq|混沌型兰特|usr_344a510e-723e-4da7-bf23-fab7081a9812|avtr_1811ab8c-976d-4544-bff4-55b6eda38b22|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_131cd6f1-ea78-4371-980c-c8226e60ef7b/1/256
 qwq|小熊软糖|usr_6dab96b7-58df-4028-8faf-7e55bffe5e62|avtr_235c916a-fc09-4f83-b01a-dd6b6d37af74|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_4801a18b-a099-4048-b865-98c0fc65e366/1/256
