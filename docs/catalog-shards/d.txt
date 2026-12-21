@@ -3259,7 +3259,7 @@ cs:go t|Deus vult96|usr_4479d51c-bc3b-4cb9-b0dc-d7ed6e6a31ee|avtr_151b8977-9c03-
 cscorp operator|D o o z y|usr_2514aa56-f050-4ee2-8604-abd2eae2254c|avtr_58c984ab-dcd3-4afd-a382-a1d6991127ca|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2c25d2fa-eb79-4ef3-837e-aafd15ab515f/1/256
 CSgo|DamnBobby|usr_c936393e-d9a9-4ca1-a653-5b52a5317242|avtr_5eeaf196-485f-49ca-b502-e33d3641a728|VRCNDb|PC|
 Cstm Avtr Kanna|Darkkloverkiss|usr_d91559f7-4a27-4439-9795-a540995d3830|avtr_ebb6698c-a27b-4ac1-b37c-81a6c8d70377|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_65095b55-cd5d-4939-ba7b-2603e14c8338/1/file
-cswx1|DoloHagasei|usr_505e1b92-3dee-4850-b42a-05fbbbba2efc|avtr_3dad64c6-8bbd-4604-af1d-9d21c821e593|VRCDB+VRCNDb|PC|https://api.vrchat.cloud/api/1/image/file_618629cc-aa04-495b-b545-b7b073d9b574/1/256
+cswx1|DoloHagasei|usr_505e1b92-3dee-4850-b42a-05fbbbba2efc|avtr_3dad64c6-8bbd-4604-af1d-9d21c821e593|VRCDB+VRCNDb+VRCWB|PC|https://api.vrchat.cloud/api/1/file/file_618629cc-aa04-495b-b545-b7b073d9b574/1/file
 cs˸s ct gsg9|DeafBoi|usr_0a04904c-8013-4225-a6de-543d88d8caab|avtr_0603ea01-bdad-4c8b-aad9-87fc5a23967c|PAW+VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_47ca4fb7-3873-4eb6-853a-6dee132c608c/1/256
 cs｜ds-243|DS-243|usr_b681c2cf-1651-4333-8d18-26e7115eca69|avtr_30213416-e573-4508-97ea-d3953829cea3|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5b63ce3e-e8e7-435c-9616-a4336c0dbd5e/1/256
 CT|doomagetten3000|usr_82cb917d-ed1d-4790-ab5e-c246d2a938c3|avtr_32077e72-1aa7-4766-aa7f-cf43dd4a6d38|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_925aaf10-f226-4895-839d-51ce510c6df9/1/256
@@ -29108,7 +29108,7 @@ shadowlight74|Djgold9|usr_0467ed6c-2b24-48ab-980c-42f688ca996b|avtr_4a92f57d-4fc
 Shadowlord|Dοllie|usr_43dc9d6a-805d-4823-8328-78a9de3efc04|avtr_a1fde3fc-af74-4b98-a9bf-fc46f440eb48|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_f6a0db2e-6860-450f-8165-268db22e86a8/2/file
 shadowmikuuu|dragonmoto|usr_796eb2eb-ff1d-4c09-bcdc-1aab7e1de572|avtr_bcdb2094-0b04-47da-8c04-84087c3c3235|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/1263835863.thumbnail-500.png
 shadowtrooper （fge）|Dαrth Vαder|usr_4ccfe0a7-7809-408c-a247-cefde295fdb2|avtr_82b37f5c-b903-499c-84f8-6ff52e78abd0|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_104d57fd-8703-4799-a0cb-084cf8364cba/3/256
-shadowxspongbobxshrek|de lijn|usr_a776af54-1d51-49a5-830d-78fccd426a17|avtr_955a3f46-4cd1-4010-9738-e81b41067d4c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_dbdd3227-c626-42f6-8f4a-24464759322d/1/256
+shadowxspongbobxshrek|de lijn|usr_a776af54-1d51-49a5-830d-78fccd426a17|avtr_955a3f46-4cd1-4010-9738-e81b41067d4c|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_dbdd3227-c626-42f6-8f4a-24464759322d/1/file
 shadowy husk|Doctor PAP|usr_8ea688d6-4415-472c-9e77-c99a377a318d|avtr_7c90a26e-6fb5-4f14-a616-c0ad800164a3|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d35368df-96d1-419e-ab6b-56f179489772/1/256
 shaggeth|Decodinator|usr_c3b66bfb-d2ad-40d7-8269-a6d7697936a2|avtr_9c2dfc08-82b8-433f-b0e7-114458873dbd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_34e7af4c-e765-4cda-8cc3-5ef31d4ffd9b/1/256
 shaggy 10％ power|Daniel OMeGa|usr_e57a1d8a-8e4d-441f-83a4-d4098b71f262|avtr_c635ba80-702e-4e11-85a7-18cc3d0cf354|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7e5c3e59-3107-4566-ae30-ae0b554a0d2e/1/256
