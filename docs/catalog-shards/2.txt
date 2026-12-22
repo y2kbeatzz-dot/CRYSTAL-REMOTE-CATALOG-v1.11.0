@@ -32,7 +32,7 @@
 1958 chevrolet bel-air nyc taxi cab|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_c4c892ba-7d40-4ec9-aa57-5783c7177511|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ed169db4-a583-4027-a918-c1ca904e6d52/1/256
 1960 chrysler saratoga|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_e51ec9a1-2761-4065-b260-e2712a943416|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f84fbf94-97b3-4610-8e39-98a91bd9a376/2/256
 1963 chevrolet c10 pickup|2fast2kart|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_bb184c7d-103e-4b13-bbb1-0d7d6a2fef9c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_bb1ea5c3-444f-4c5a-97c2-12ee2b92a29d/1/256
-1964 Fiat Abarth 595 SS|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_c4e502b2-e940-4168-9d52-495d494c660b|PAW+VRCDB|Unknown|https://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_d26b7049-382b-4eed-9ec0-6b5374403a8b/1/256
+1964 fiat abarth 595 ss|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_c4e502b2-e940-4168-9d52-495d494c660b|PAW+VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d26b7049-382b-4eed-9ec0-6b5374403a8b/1/256
 1965 ford mustang rtr drift car|2fast2kart|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_09bf1d7c-f898-421d-af5d-69443f80b179|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_b0550ea0-cfb8-44ea-8186-c9ede325514d/1/256
 1967 alfa romeo 33 stradale|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_a3c9f3f4-18f3-4cdd-a6e1-bb4d3e63a6c7|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d639368e-b48f-4359-87b4-37da46ea2789/1/256
 1967 alfa romeo stradale|2fast2kart|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_ba2dde67-57da-4d22-b89d-d313010291eb|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_54e36980-7a25-4722-853f-1e60ddbd7a9a/1/256
@@ -1742,7 +1742,7 @@
 2dj|kymacbug100|usr_7024c37f-8618-4b89-a5b4-90f2efa2b030|avtr_54df8844-9c5b-46fe-86e8-b7cb44617025|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9dc3b9cf-15d6-466d-b57b-6aaa10071dd9/1/256
 2dkannaqyr|Qyr|usr_a47154ef-3126-49ab-9960-6ffe54081994|avtr_3488c1c9-df80-4cf8-80b9-dea44333640b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_700fc171-0659-47e9-a980-54d0b629520d/1/256
 2do regalito de Zawa ewee|GloomyPoomy|usr_acef7dbf-8ad1-4387-bb8d-7951ced3761e|avtr_af98e8e2-7b29-464d-9ad8-d4706258f7a8|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_b46e0cac-5e76-421c-9a1d-2658b614b91b/1/256
-2dxcon|Ｋｏｋｏ|usr_bfc38880-dc19-43a0-b973-5b84b3a9c499|avtr_68a232dc-0876-48a1-9d04-10f5f8365ea6|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a87637e1-6314-47cc-b020-d375b05f2606/2/256
+2DXCON|Ｋｏｋｏ|usr_bfc38880-dc19-43a0-b973-5b84b3a9c499|avtr_68a232dc-0876-48a1-9d04-10f5f8365ea6|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_a87637e1-6314-47cc-b020-d375b05f2606/2/file
 2D（io）|Starburst-|usr_da4975e6-0aa3-4c12-9e42-93b18d758280|avtr_3347cbfb-fa39-40be-bf79-58b15862b93a|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_3eb718d0-1888-4ab2-8d84-b2d54258bc65/1/256
 2econdtry|2econdTry|usr_8456ca82-384a-453d-89da-f067e25705f8|avtr_9e749e11-5aa3-45c8-8bd9-b022e41e4c2a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a36af56f-7aa3-4a14-a0ff-15518da16778/2/256
 2edxw|weso111111111111111111111111|usr_62546c4f-5f9f-4cec-8e0b-4081e9e69d35|avtr_dc1711e8-5141-40e5-b3ad-2b7defc36b86|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/1753459375.thumbnail-500.png
