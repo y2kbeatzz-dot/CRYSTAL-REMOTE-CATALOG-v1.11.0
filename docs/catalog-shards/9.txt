@@ -43,7 +43,7 @@
 90'S|FluffleSnorf|usr_29ee0042-51b6-47db-be31-2c8fb2aa3d8c|avtr_8b05fea6-e578-4081-872c-cb4d3edb0e3d|PAW+VRCDB|Unknown|
 90's|TuskyTheHusky|usr_d49e316a-d09d-433e-9045-4f02fb25f645|avtr_d621ba54-3826-434c-b538-ed7f529d8c3b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2199197f-f816-4452-ae84-297cb7973011/1/256
 90's Arcade Amogus|Teti-Viba|usr_27515e2b-c82d-42e3-8708-2432dacdd46f|avtr_3e0dcbb2-96c2-422e-ac31-9e34475f1a60|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_cf35146b-a62b-4bd2-9152-e70467de28a2/1/256
-90's Boxart Miku|BlueCheeses|usr_f462b03b-e693-4ba4-9d61-7c126f72bcf4|avtr_8f5427be-a657-4d73-9d9c-cef1c44271dc|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_1178c80a-742d-4616-a9ac-70c63d5b395c/2/256
+90's Boxart Miku|BlueCheeses|usr_f462b03b-e693-4ba4-9d61-7c126f72bcf4|avtr_8f5427be-a657-4d73-9d9c-cef1c44271dc|PAW+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_1178c80a-742d-4616-a9ac-70c63d5b395c/2/file
 90's cuga|-Revit-|usr_d04e6ba4-3669-48bb-9750-0ac0b920f4fc|avtr_7e669c0c-fc63-421a-9098-a6082356f0cd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5f005805-599a-4d6f-96de-df13d1db147e/3/256
 90's gang|takeyo|usr_b3e01bc7-f0fe-4bfb-9a70-697a14b40946|avtr_52d37a91-8f06-402e-a5d9-782b3a623386|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_4fab2bec-f9ad-45ca-95a3-8b65a2275739/1/256
 90's hatsune miku|Ultimna|usr_a5947e1b-ccca-4686-83a5-123b3cd994a0|avtr_9cce2c22-c10d-490f-a0cc-b88013473d9b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0d8feca8-4bfd-4b4c-8ded-cfa85c9ca591/1/256
