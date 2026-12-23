@@ -689,7 +689,7 @@ ae86|Radiomann|usr_87dfdf40-a61f-467f-b014-94eb43e64116|avtr_84930350-340b-48e2-
 ae86|Roadhog.|usr_f168e583-95f0-45bc-ba1d-f20db2f12005|avtr_b9629833-968f-486c-a6a8-d366dd13fd76|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_c62f0343-a395-4963-930e-f635e69c7abc/1/256
 ae86|Rosa|usr_91e3493f-ff36-4e93-9105-8d2a89a428a8|avtr_ca3d7aab-5519-44be-a63f-01d0a135a5ac|VRCDB|Unknown|https://files.vrchat.cloud/thumbnails/893529796.thumbnail-500.png
 ae86 2|RobertLink17|usr_95ea4a1f-4a21-4d3b-a99b-33f6d1f823fa|avtr_98326cee-bbd0-4e83-93c6-11e82a268028|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5368f2a0-6f43-467e-941d-056a25c77bd8/1/256
-ae86 fixed|Roadhog.|usr_f168e583-95f0-45bc-ba1d-f20db2f12005|avtr_c188094f-f22f-425e-919d-90cccb5e38ae|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_76504839-5bbb-4239-8f35-59caad5d10ec/1/256
+AE86 Fixed|Roadhog.|usr_f168e583-95f0-45bc-ba1d-f20db2f12005|avtr_c188094f-f22f-425e-919d-90cccb5e38ae|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_76504839-5bbb-4239-8f35-59caad5d10ec/1/file
 aedd gregor|Rytops|usr_d569c099-d023-45ae-877d-5be87a81a62d|avtr_f593c60f-99be-4f45-a65c-d2f5459300b4|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_599d9a0b-e6ec-4590-a121-4db2cdf3aed8/2/256
 aelk' naezc （female）|Risulite|usr_33111fb3-03f6-4891-b9c7-ceda2a080722|avtr_4285410d-4f98-4a63-8fff-e59df4a68ebd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f1b8d4b5-6c6e-414b-bec6-7fcd68150640/2/256
 aelk' naezc （male）|Risulite|usr_33111fb3-03f6-4891-b9c7-ceda2a080722|avtr_7547620a-0647-4228-8de1-3f8a098ac086|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7ac6d5f6-273e-4ce1-96bb-cee78c6103d3/2/256
@@ -7597,7 +7597,7 @@ large whale|Rare Bear|usr_916563aa-1635-41e7-a1fa-7b00656f0295|avtr_819423f3-2ae
 larkv1|Rin~~|usr_717ea46b-f333-4448-9a71-a1be0ecf3d1e|avtr_3cd717be-cd75-4135-98e5-5472a45cae98|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9f169ba1-b4be-4530-9555-fbf1ffe66987/2/256
 larry johnson|RedZano|usr_aadbac2f-3df9-4bf3-b5cc-fb9003c441f8|avtr_964a2962-13a4-4a41-acd1-83d9da7f92f1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_59ad6c32-8674-4d66-bebd-8ffeae68e504/1/256
 larry（best twd game character）|RОDENT|usr_27c9386f-dbf0-4b0f-a731-e5ceddd6bcfd|avtr_558efe1c-2c52-4088-8a45-f660e48ba27f|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_46a5815a-b1a6-418a-bf4f-8671b85053d8/1/256
-larxene|Rafael⠀|usr_ebce3002-6079-47c2-8121-10eef536dea7|avtr_3bad2a4a-7736-48d3-9d2d-a2bd4c5786b9|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_43c5747b-9672-40c9-9264-1bcc1891f680/2/256
+Larxene|Rafael⠀|usr_ebce3002-6079-47c2-8121-10eef536dea7|avtr_3bad2a4a-7736-48d3-9d2d-a2bd4c5786b9|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_43c5747b-9672-40c9-9264-1bcc1891f680/2/file
 laserbeak ＆ buzzsaw （g1）|RaptorGod95|usr_6b55a515-fde2-4034-b666-168c68617503|avtr_05916a8e-912d-4814-8266-f156a938324b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_749afb46-58dd-4a6b-a0f5-d7c076e52e98/1/256
 laserdome red|Raccoonteur|usr_f6092fe8-e706-4d6a-a72e-575498f47a9b|avtr_aa22c9c5-b20c-4372-9697-3e5169860b89|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ec4690ce-36ea-49ff-8590-4355c0a61a36/1/256
 laserdome romuraisu kerian|Romuraisu|usr_9dcf1b41-7e4b-49e0-8e3d-fbf95ce18515|avtr_2956c199-df36-4f50-9229-118df97f6be2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_73f6ed4b-4da2-4287-9f4b-306a22c59560/2/256
@@ -8553,7 +8553,7 @@ MG coin|~Robo~|usr_f9e03daf-c6f2-4280-97eb-236a02fece70|avtr_d93c28a7-7904-4cb1-
 mg42 rebel|R․O․Y․A․L|usr_d7fbb5da-9a38-4a34-9dc1-40044a645ef5|avtr_3ce141bf-9f19-4ee8-a89a-f744c435514b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_58eb3eca-5698-4686-8d08-2cc76d1be2aa/1/256
 mgs solid snake|RedThon64|usr_330f4462-673c-4a71-b3bf-fcf47ee9b6dd|avtr_45eb2e72-abbe-4f73-8808-baab952a1b1f|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_1426bb9f-3fc5-4a2e-9fc2-4875e5299d57/1/256
 mgs3 snake|Raiju XVI|usr_d1475f8e-cebc-43e0-8b8e-f211f1b74d94|avtr_043b2e6c-a2ae-439b-b0ef-4125f5d71377|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_611e7b7b-c92d-4ccd-9f05-5455401ef94b/1/256
-mgsv ground zeroes tuxedo snake|Rick_Grimes192|usr_d4ef7e54-bbef-46a3-8b6f-5fe6c76c2781|avtr_e9fb98ca-7e84-4059-a78f-34255d9874dd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ed074b04-e583-4c52-a662-ba74405c1d33/1/256
+MGSV Ground Zeroes Tuxedo Snake|Rick_Grimes192|usr_d4ef7e54-bbef-46a3-8b6f-5fe6c76c2781|avtr_e9fb98ca-7e84-4059-a78f-34255d9874dd|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_ed074b04-e583-4c52-a662-ba74405c1d33/1/file
 mgsv venom snake demon mode|Rick_Grimes192|usr_d4ef7e54-bbef-46a3-8b6f-5fe6c76c2781|avtr_d2b6b6fa-b0f9-4cad-bd7d-7b9a8f3c3f1a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fbad1375-4060-4a2e-bb82-8c74087b72ab/1/256
 mgsv venom snake square suit|Rick_Grimes192|usr_d4ef7e54-bbef-46a3-8b6f-5fe6c76c2781|avtr_da4d7001-f6f5-4919-a311-d4876d02f8df|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ee52fdd8-5a65-4e8b-b83d-934d57d59e93/1/256
 mgsv˸ ground zeroes - big boss|RickyG192|usr_d4ef7e54-bbef-46a3-8b6f-5fe6c76c2781|avtr_e2097e70-2e36-45dc-aec8-2d3d3ef6744b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_eb0c5566-0872-4dbb-b4aa-62f6b2900037/2/256
@@ -14266,7 +14266,7 @@ re3 zombie nikolai|Comrade_Bonnie|usr_fee2942d-a4a0-4175-8456-0a5b46be9fc1|avtr_
 re3 zombie ubcs|Comrade_Bonnie|usr_fee2942d-a4a0-4175-8456-0a5b46be9fc1|avtr_a360bc48-dc63-4cd3-af6e-efd2261551c3|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_0fe66c8e-a53a-4fc9-8e90-7d24f7a6e949/1/256
 re4 2005-jack krauser|『x』『i』『n』『x』『z』|usr_d4e856ba-eddd-4197-bff8-56684b8c6121|avtr_99fe5d6c-8572-4db2-905e-3813b260c632|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_aa260809-9777-4ffd-9762-9d765013c5ae/1/256
 re4 chicken variation 1|Nefariousley|usr_32e0782c-660e-43d7-8b10-c3f6b68540fe|avtr_556fbb1a-e19a-4460-b076-7923bf4c5951|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ec94842e-0b74-4fdb-97e2-b3eee15c4a89/1/256
-re4 executioner|TheHungHorse|usr_0201e450-24a1-4ff9-b06f-39ab944557a5|avtr_026b6bfc-905e-40fb-9082-c57c4f5efa7d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_fee9fe84-8793-45ff-8969-a42764937e5b/1/256
+re4 executioner|TheHungHorse|usr_0201e450-24a1-4ff9-b06f-39ab944557a5|avtr_026b6bfc-905e-40fb-9082-c57c4f5efa7d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_fee9fe84-8793-45ff-8969-a42764937e5b/1/file
 re4 red executioner|TheHungHorse|usr_0201e450-24a1-4ff9-b06f-39ab944557a5|avtr_14143f00-2760-40b2-be1a-3cc36b1ccb63|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_bd7c379b-54ef-4e5f-b753-b51ae8c2fa54/1/256
 re4 rpd leon|Gouda-Cheese|usr_a92bcf36-8989-4f2c-9f03-d729553a2bbc|avtr_4848cc1d-5754-44f4-aace-fdfeb6a65560|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9f79f760-4059-4e64-8f2d-02718fc36f2f/1/256
 re4r-ashley graham|『x』『i』『n』『x』『z』|usr_d4e856ba-eddd-4197-bff8-56684b8c6121|avtr_aa1858ad-0442-4eb2-886e-b2c9a4da55dc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9d2acd2b-cbcf-4b3f-8a06-d24443a7c494/1/256
@@ -14310,7 +14310,7 @@ re_ts_01|Sirohone|usr_4d450a01-b5ea-4333-b99e-7b95f1da51f6|avtr_58ec5483-d56a-4d
 re_vdf_soldier|いすぷ_びたみん|usr_eb8fe965-a630-495b-8e6d-d04ea41b39ef|avtr_23b29418-4040-44cd-bddf-ce14bc2504aa|PAW+VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_67c5cf8d-677f-45a1-9501-41d4926f5d50/1/256
 reach evolved|John−117|usr_a4d1eaba-9fb7-4fe8-9462-bdb366a1d059|avtr_da8f22ac-699c-41db-9e0c-701457b408f6|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_1dab58f8-11d1-43e5-a94b-56b46c0c26f9/1/256
 reach hobkin|FireboltthePony|usr_f14c43c4-7241-4701-8f8b-77e83db47a8c|avtr_f60f32ac-a38b-4612-8039-e2affea7fbe8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9d31679d-ec4a-4727-857e-dfe510900cbf/1/256
-reach jfo possibly fixed|Kim Jong Hoon|usr_519e462f-8c75-4ca5-a7cd-16b0e98017f7|avtr_9de0cc69-18c8-4fd0-9aa4-f3985378bb88|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a180cc30-13fc-4a37-9707-58113d99d2f9/1/256
+Reach JFO possibly fixed|Kim Jong Hoon|usr_519e462f-8c75-4ca5-a7cd-16b0e98017f7|avtr_9de0cc69-18c8-4fd0-9aa4-f3985378bb88|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_a180cc30-13fc-4a37-9707-58113d99d2f9/1/file
 reach marine male redux|Mesa Vez'eer|usr_7ef6f511-92eb-444c-9c69-d29bf4cf5b5d|avtr_4c80e624-4cf0-4f31-aff8-17596440f75b|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_58c7183b-c58c-4080-8832-3c7deccc0857/1/256
 reach mkvii purple|XanderNotZander|usr_0f9a87be-7eaa-4e2e-9771-7d2adf9b270c|avtr_387410e7-b4a4-449c-9a10-4e7d4c47dfed|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f8030124-09a7-4d4c-9e02-acf10e547464/1/256
 reach rex|Lupus Rex1891|usr_c03da84e-87a8-4a45-9647-d5e05a2ee436|avtr_f8e4230d-f091-4799-8c33-b517bd9d10ad|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5de76b78-e19b-42d4-873d-5efe91ae2cad/3/256
@@ -17616,7 +17616,7 @@ Rexcetta furry SFW|Lykenth|usr_e478827c-73fd-44d8-95ce-f9a68ef31d8e|avtr_837fb91
 rexdigigradeottertail|PhotographOtter|usr_e4c60282-972f-415d-bbdd-6255453efd49|avtr_fe4cfde5-3d45-4f70-a081-e56844585a83|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e925da2a-8564-4952-8988-7743a9eb9c64/1/256
 rexdona|Fidona Han|usr_1bf274c6-2a25-4f77-a972-5932d10c0e0f|avtr_3b36240f-b927-46e3-a666-bd746fe9e8fb|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_3260304e-b836-4bf0-a236-eb1c6a5862a7/1/256
 rexduck|RickyDotVR|usr_ffacad83-0541-4005-a00c-9aa2349af461|avtr_cf2f0a7c-225f-4e0b-ad3e-f154ff1409d2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e4eec98b-3f9a-4ac1-b4cb-06462d512bc3/1/256
-rexentine|Hirozu|usr_bdd6c1b0-fc12-469a-acda-5de5803a6294|avtr_83522b6c-513f-47aa-89e5-4e2d9ae39eb3|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_5e88f359-6984-4225-aee0-326f4186f1fe/2/256
+Rexentine|Hirozu|usr_bdd6c1b0-fc12-469a-acda-5de5803a6294|avtr_83522b6c-513f-47aa-89e5-4e2d9ae39eb3|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_5e88f359-6984-4225-aee0-326f4186f1fe/2/file
 rexfam0 2․0|Fam0|usr_2854fec0-181c-4d60-84fe-1187eda89f4f|avtr_27467ae7-5f21-4c68-826c-bcfcec5ed019|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_39723f7e-78e8-4ba7-a52f-76bf13366f50/1/256
 rexfam1|Fam0|usr_2854fec0-181c-4d60-84fe-1187eda89f4f|avtr_6767d564-3cd4-4472-86ee-5b72a5bcbfe5|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e39b6ebd-02d8-4bbe-83e4-993605b1513c/1/256
 rexfix4 metal gear|Koda|usr_74f9f429-8228-4027-9d61-c613c1a6bcf3|avtr_efc796ef-30f4-4c05-b3e4-103d7e61b714|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_6da7b5c2-67f9-4150-b705-668296c11ca6/1/256
@@ -19986,7 +19986,7 @@ rito link stylized|Gurrington|usr_dfcf0af9-5ad4-4bbd-8523-fae8bedc2db1|avtr_1ecc
 rito's white|｛Gone｝|usr_017e96d8-521f-421c-a01e-60fff19c3429|avtr_a47e7ab4-7b9a-4f42-9320-edcbb33d0279|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_170c183d-2a48-424d-a208-29c786f56fc5/1/256
 ritoria|NETRAXY|usr_536d9689-5e0a-4cf2-a87b-1d86ba6eafd1|avtr_a8f42139-c7df-47d1-83ee-4a7f300b38b4|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_520d9868-4637-4a69-844f-b1658ed79b27/2/256
 ritsu but armed|Miilkblood|usr_7e1b71f4-84b8-47ef-be74-533a43046640|avtr_065d9c62-2209-4d5e-bbe3-fc28ba3c319d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_be00a200-06f2-4fe2-b9d4-b66350ce9248/1/256
-ritsu deluxe|Kirtide|usr_a57b19fc-cda8-4cad-943e-67a25bdf42c6|avtr_7aed4ef8-78e5-4e29-84a4-28807e1fa786|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_dbfb5b92-e724-4173-96e9-687cc8de6527/1/256
+Ritsu Deluxe|Kirtide|usr_a57b19fc-cda8-4cad-943e-67a25bdf42c6|avtr_7aed4ef8-78e5-4e29-84a4-28807e1fa786|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_dbfb5b92-e724-4173-96e9-687cc8de6527/1/file
 Ritsu Furry 2021․1|MKKelvinHK|usr_6ceb9bbe-78ef-4d09-b000-2f0746494e63|avtr_2d0b7471-6919-48bb-9278-bf1927a2a08c|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_cd1b42cc-a0c8-41b9-854f-c489a65a2780/2/256
 Ritsu Furry Rainbow Outline|MKKelvinHK|usr_6ceb9bbe-78ef-4d09-b000-2f0746494e63|avtr_25144384-8527-4bcf-a112-cb19a7347716|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_e1c77071-3a6e-4b72-a2c8-1dfba884003d/2/256
 ritsu tainaka ǃǃ|୨୧ ᴄʟᴏᴠᴇʀ ୨୧|usr_2c0a0c77-c28f-4c8c-b7ed-797ba7ea2674|avtr_1bbd6982-3a71-4937-9a90-4c42227ab497|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ed216331-9334-4144-88a7-12503d3de7ef/1/256
@@ -23911,7 +23911,7 @@ rtx uganda knuckles|FelBorn|usr_9f645b36-d26d-47fb-b76c-28ed6f57fc8a|avtr_0dff58
 rtx vanny skelly|DrPickleCheese|usr_ef915a22-cb8e-4eb5-9424-de07f4476244|avtr_26de2296-99e0-4c52-95f5-3d2fa752ee28|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_474c7e1d-5e8b-462d-914b-453f174425a3/5/256
 rtx walker|SpacyRainbow|usr_a2cd1044-9a00-4fb7-91ad-b51dc79fb52d|avtr_f8d90105-da5e-4710-b319-8ed80460797a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9a4685b9-7fe0-4fd6-a8d5-0aefce057e33/1/256
 rtx woody|Austin Bowers|usr_38b6a729-6030-499c-b964-3c26447a4aef|avtr_56d4683c-8cc5-4f3d-a69e-76a5fa021036|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_9391571a-565d-4683-baa1-7ee7a22f74cb/1/256
-rtx xenophanes|Fuexname|usr_d92b57e0-a2b8-41ae-882a-1f4a6d0c8f77|avtr_5aa5d7cc-8cdb-443c-992f-2765402c81dd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_30e76dd2-4872-4368-a033-f7d2615dff71/1/256
+RTX Xenophanes|Fuexname|usr_d92b57e0-a2b8-41ae-882a-1f4a6d0c8f77|avtr_5aa5d7cc-8cdb-443c-992f-2765402c81dd|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_30e76dd2-4872-4368-a033-f7d2615dff71/1/file
 rtx ǃ sans|ToaztyTheBroski|usr_e6e52c47-29a9-410f-b9d6-0ac7304dbef7|avtr_1c822bf8-ae1c-4358-a631-ceaf517fbd22|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_14a1bf84-f7f9-41dc-85a1-64f31af7535f/1/256
 rtx ≺kon≻ whydoucum|OXOOO|usr_d7bdfc0d-8785-4606-8128-f2e83bfb0a2c|avtr_822aac42-c499-4c07-80c0-0fcfc8f52239|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_eb8ad4ad-44af-48fc-ab3c-aca0b1250d79/4/256
 rtx-boi|ArtisticIT|usr_1144f66b-fe7d-4883-9568-5c972b9ed365|avtr_040eb8c1-aa26-480e-97dd-98c9f6c5a737|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_360f08cc-0e11-4065-b5e7-0d0d870b83de/1/256
