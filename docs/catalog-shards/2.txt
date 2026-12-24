@@ -402,7 +402,7 @@
 2016 Renault Duster ［From Cross Customs］|Cr0ss39|usr_36db55d2-e521-40e3-9852-fd6ea4b8d19b|avtr_f3b90ffc-104a-4a90-a5e2-f6cf369bca53|VRCNDb|PC|
 2016 RM-Z450 3․0|2FAST2DRXFT|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_efeaba92-914d-4f21-90fa-0044ddf96d37|PAW+VRCDB|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_5f9298e4-d87f-4211-823f-3dc19d018f8e/1/256
 2016 snow miku|Taimaishiu|usr_5770dc91-5209-4541-a829-9d4b8e19e794|avtr_3b79b184-b553-4c24-9aa1-f970581dfc73|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_ac35897a-095b-418d-9aeb-fa5a09c2913c/1/256
-2016foxgun2|Alex Yariven|usr_948b9e29-5baa-4273-9dad-b8e9b1848018|avtr_f6fbbeaf-cce7-4020-822a-91a95f928d17|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f1144805-5945-4506-8c74-d644c549c437/1/256
+2016FoxGun2|Alex Yariven|usr_948b9e29-5baa-4273-9dad-b8e9b1848018|avtr_f6fbbeaf-cce7-4020-822a-91a95f928d17|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_f1144805-5945-4506-8c74-d644c549c437/1/file
 2017|- P I R A C Y -|usr_6d82e700-c41c-448a-b552-ed7c2ec3d04b|avtr_1b9addbd-0516-4159-87d8-2b6411149cf6|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f5042808-c65a-43db-bea9-f2b088ad074b/1/256
 2017|osоuf|usr_029aa79d-b7ce-423f-bbcf-dd8408474eb2|avtr_c1f38d46-597d-45f9-8829-04a8c3fe80de|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a6bca65c-5baa-4990-9b95-4d6ddf065ea7/1/256
 2017 chevrolet camaro zl1 ［from cross customs］|Ilya_Cross39|usr_36db55d2-e521-40e3-9852-fd6ea4b8d19b|avtr_4e3dc460-7452-4c8a-bf5f-ceb8721bb5ef|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_f94c6d3b-2585-45c9-a789-6eb480a8abcf/1/256
@@ -2245,7 +2245,7 @@ remedyv9halo|ＲｅｍｅｄｙＯｗｎｓＹｏｕ2|usr_e776ef3b-a349-458b-baf
 renzo|2SN？|usr_4d30030b-fd7e-4932-9e33-19448a4914e9|avtr_a44f04ac-2876-449d-9a5c-d454a85a1d64|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8edd2c7d-6cc7-4c31-9e52-bfdae199b537/1/256
 rexaidum 2․0|20Dan|usr_a81295ed-6ece-4358-89f9-df7a26055570|avtr_188c9643-7c7c-4298-913e-f0422b56e0db|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_90bb6008-8352-4971-bd26-008dce13c98a/2/256
 rexwolfen7|2ndJakkufear|usr_49931d79-c3b5-46bd-b1b3-4153f0d2bef9|avtr_94949deb-1c8b-470d-b42f-caafcdaad576|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_46b4b972-5776-4638-8016-3e9b92f5ab8e/1/256
-robloxgrill|22 6 1941 дерьмо 441f|usr_b68da399-c231-4388-b2fd-b5c132bb441f|avtr_fc51a1d0-98ff-4fc7-88c9-d8d64e40c44b|VRCDB|Unknown|
+RobloxGrill|22 6 1941 дерьмо 441f|usr_b68da399-c231-4388-b2fd-b5c132bb441f|avtr_fc51a1d0-98ff-4fc7-88c9-d8d64e40c44b|VRCDB+VRCWB|Unknown|
 rogue kanna|А2|usr_a4db7dbe-5865-4e52-aeb7-b36c75458102|avtr_651d10dc-baef-4270-860d-eca2b3aa9064|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_71d92044-4ed8-48c0-a56b-a35c3ca15582/1/256
 Rose's OC|［₲☈∀ⓨ］2004|usr_10d2f625-21f2-4091-8213-7c4d67360967|avtr_2041a94c-bcf3-46d4-8852-49a564166b7c|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_c6ec82fd-828a-442b-979c-550ad297e7d3/8/256
 r․i․s․ soldier|2BDon|usr_5447f93c-18ef-45df-a71c-1c9a6869b542|avtr_f073697a-6013-4d51-a5e6-c20e15c18bbc|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7d6a6f10-ce63-4894-8bcf-5ad6e4aa6946/1/256
@@ -2286,7 +2286,7 @@ tessaku_tnp|東京都千代田区霞が関2-1-1|usr_3fc5e20d-7085-43b0-9a55-5489
 test avatar 1|22bizz|usr_7ab32661-6b3f-49be-8647-d8f21b1821bd|avtr_7a237999-8108-4044-9156-21339e810b07|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_cdbc02c1-ff06-4a03-b01f-59fad1f3ac46/1/256
 thefoodman shina inu|20nik|usr_a81295ed-6ece-4358-89f9-df7a26055570|avtr_6f595e0c-8760-42c3-9b96-c6443ce33d24|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_29ddf94e-77c8-42a5-9e5a-a291ea4897c3/1/256
 thief 2 garrett|204863|usr_d3be2aa5-806a-41af-ac8d-ae7c1640a953|avtr_03a8574d-d1cf-4313-a465-2e2734e86ebd|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7934aa71-933c-4529-9d14-1258249a08d1/3/256
-tidefoxgirl|2Sirius|usr_b134a7b1-cbe1-43b9-bc05-38ad0cc8946b|avtr_b476a4ab-6e1d-4ba8-a7bb-e2f1b4e89746|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_4cbd9846-a698-4834-8aac-ba6e5e755055/1/256
+TideFoxGirl|2Sirius|usr_b134a7b1-cbe1-43b9-bc05-38ad0cc8946b|avtr_b476a4ab-6e1d-4ba8-a7bb-e2f1b4e89746|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_4cbd9846-a698-4834-8aac-ba6e5e755055/1/file
 tiger|22bizz|usr_7ab32661-6b3f-49be-8647-d8f21b1821bd|avtr_dc619cfe-8150-403e-b7c2-f747a060ffae|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_7ae13859-7257-4a8d-87b3-61c638e40872/1/256
 tohru|203Null|usr_d806a9b3-703c-44c5-8e58-52b555aa4908|avtr_25f89c5c-00fb-40e9-86bb-13be8b734c7a|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_d26a6d2a-c260-46f3-9643-35a28d65fa04/1/256
 top fuel drag car|2fast2kart|usr_64e71c92-3511-4e4c-a221-524e10eaae32|avtr_daaac425-a781-447b-867d-71331b91f437|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_86ded739-079b-4211-a8b0-28034ae75bf3/1/256

@@ -878,7 +878,7 @@
 0x0000|SK_Artemis|usr_7400130b-8421-42e3-93d9-f0e1e040c71a|avtr_17f2f7f5-8bd0-428e-b99d-2901d1244bd9|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e02ced94-c8b1-4a68-8d44-c4a2b398be16/3/256
 0x1 taidum|arlojay|usr_b3cd7380-3c59-4afa-9de2-f79f684c9ecf|avtr_866dec6c-8ba1-4f2c-a76d-efa5d1763ed8|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_a0206175-b5cd-4a12-aa5c-193a04e2e901/2/256
 0x43555445|TSUMIx|usr_6fa478a6-96a3-4ec0-a5ca-ab9b24c1a504|avtr_8ddbc58d-8914-4a6a-8d39-f7e21269205c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_14a89b4c-675e-419e-b6b8-bbef552eee17/8/256
-0xgasmask|drdoge․eth|usr_d0cb72e3-8c1a-476f-b1ef-693fe90b31ef|avtr_93132564-0b91-4abf-af37-679631d6fa2d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_64d660b7-7970-4e71-a92f-c4ac51395001/3/256
+0xGasmask|drdoge․eth|usr_d0cb72e3-8c1a-476f-b1ef-693fe90b31ef|avtr_93132564-0b91-4abf-af37-679631d6fa2d|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_64d660b7-7970-4e71-a92f-c4ac51395001/3/file
 0xvest|drdoge․eth|usr_d0cb72e3-8c1a-476f-b1ef-693fe90b31ef|avtr_26a0bc2a-95ac-4dec-87a1-e00ff58906ed|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_714fbd71-66d6-48e0-b7e1-26b5be348ca6/1/256
 0zfr|ǄǄǄǄǄǄǄǄǄǄǄǄǄǄǄ|usr_8bbfa701-865e-46b5-bf27-3ac7f2622566|avtr_2f45a125-2fd4-4f91-89ee-f8a29d91ab75|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_59eaf848-93ec-4a64-b891-fa2e58137148/2/256
 0zfr|0zfr|usr_67abef83-cfab-49f0-b82d-e4e8a8677289|avtr_eda3b128-5d58-4a8f-9889-9fece28c6adb|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_2f2dfa7b-3508-4a85-bbe3-bb1737373222/1/256
