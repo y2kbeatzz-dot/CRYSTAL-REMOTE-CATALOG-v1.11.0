@@ -1847,9 +1847,9 @@
 2x2 （PMM）|gяєуXD_VA|usr_a70b9d1e-656c-482e-82ae-d983c54ce0f6|avtr_a0b12366-1990-4a80-834e-08067d4411b4|VRCNDb|PC+Android|
 2xBig Chino|Bagel|usr_c085dd51-6b00-4487-aeac-c77e93efa0dd|avtr_c94ba447-7a99-4853-95cf-160b6c25e774|VRCDB+VRCWB|Unknown|https://s3-us-west-2.amazonaws.com/vrc-uploads/images/image_1200x900_2017-12-23_00-12-57.png
 2xBird Bear|Merong|usr_42bb673d-754b-485b-894f-a41415a5b6b1|avtr_727c3977-c1e4-4eaf-98b6-0f6dab7d8992|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_14afd459-a31d-4c8a-9bc4-9bade520bbb7/1/file
-2xko arcane ekko|-Kon-|usr_dfdbc21a-2a4c-4f55-9ba7-54db64deec68|avtr_e60423f0-9254-4845-a737-d78f4dbcac64|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_bdefd06c-5b73-4358-8f7c-c2175ccc096d/1/256
-2xko caitlyn arcane|nars290|usr_893d6064-e8fb-457d-b55e-45d7fd765f46|avtr_6aad5804-4527-49db-a514-6e1cc33f2c46|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_e35d0f27-c15f-4ebf-aea7-a0ec05930a00/1/256
-2xko warwick|brainshake99|usr_4a68fd30-07a1-492d-bdba-a9eddeed9de8|avtr_6c798d4c-3181-425b-b47f-97e7ac05125c|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_4a6a1136-ff8c-46f2-b70c-fda5c1ff2882/1/256
+2XKO Arcane Ekko|-Kon-|usr_dfdbc21a-2a4c-4f55-9ba7-54db64deec68|avtr_e60423f0-9254-4845-a737-d78f4dbcac64|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_bdefd06c-5b73-4358-8f7c-c2175ccc096d/1/file
+2XKO Caitlyn Arcane|nars290|usr_893d6064-e8fb-457d-b55e-45d7fd765f46|avtr_6aad5804-4527-49db-a514-6e1cc33f2c46|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_e35d0f27-c15f-4ebf-aea7-a0ec05930a00/1/file
+2xko Warwick|brainshake99|usr_4a68fd30-07a1-492d-bdba-a9eddeed9de8|avtr_6c798d4c-3181-425b-b47f-97e7ac05125c|VRCDB+VRCWB|Unknown|https://api.vrchat.cloud/api/1/file/file_4a6a1136-ff8c-46f2-b70c-fda5c1ff2882/1/file
 2xl cage|kibtl00033|usr_be6fd26d-d192-4a6b-bd15-9fdf31619003|avtr_bd8dc6ba-6e21-4ff0-9055-14ca0a3b6e8d|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_435d69cc-9833-4faa-b967-9505bb39430b/1/256
 2xribbon bear|Merong|usr_42bb673d-754b-485b-894f-a41415a5b6b1|avtr_1f697ecf-1661-4cba-b781-1317a7f05f7e|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_cd19a6ea-386e-4d44-ba5a-03d0007c180c/1/256
 2xribbon bear|Merong|usr_42bb673d-754b-485b-894f-a41415a5b6b1|avtr_cdef514d-1709-494e-a51e-003b0fd8b4a1|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8e28548b-f4b0-415c-8445-b8cd78d92c59/1/256
