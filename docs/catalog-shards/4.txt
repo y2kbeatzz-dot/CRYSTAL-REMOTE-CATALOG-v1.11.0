@@ -1114,7 +1114,7 @@ wolf broken|4GWIFI|usr_0a35c256-2959-4dca-8b57-cee54ac29a89|avtr_8004d136-eb42-4
 wolf vr|4GWIFI|usr_0a35c256-2959-4dca-8b57-cee54ac29a89|avtr_9706c2fe-32a9-403e-bb8a-fb1c7b360595|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_09d5de09-5fea-4fd2-97da-656898957029/1/256
 WQQ|秋ドラゴン 4151|usr_5ff29e4e-9c6b-4a0d-95b4-ae044f4a4151|avtr_ea195060-7734-4263-aa35-32f850b6978f|VRCDB+VRCWB|Unknown|
 wraithchan|40|usr_d7ace895-9595-427e-8173-31392ed32c4c|avtr_b8437aab-fd35-47e8-ade3-a2c7259de673|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_53559fbd-13d3-483d-a398-9561dc2b4659/3/256
-XO|4Ҝ丂卄卂山几|usr_5d71be4a-83a7-4a22-99cb-4eefb26ab9bb|avtr_2b93bfad-4aef-490d-87ed-72358f112099|PAW|Unknown|http://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_d40d6e74-e64c-47c0-8dd6-e78c5ff492a6/1/256
+XO|4Ҝ丂卄卂山几|usr_5d71be4a-83a7-4a22-99cb-4eefb26ab9bb|avtr_2b93bfad-4aef-490d-87ed-72358f112099|PAW|Unknown|https://paw-api.amelia.fun/proxy?url=https://api.vrchat.cloud/api/1/image/file_d40d6e74-e64c-47c0-8dd6-e78c5ff492a6/1/256
 yama|46neko|usr_b723d6c8-8d39-4259-be84-a7f2564c1174|avtr_b6171993-90ff-427a-873c-fcc20ecf8db2|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_22349254-c711-4da2-85d4-cd2fef1208a0/1/256
 yama animation|46neko|usr_b723d6c8-8d39-4259-be84-a7f2564c1174|avtr_d152f2ed-62b9-41b8-82d2-6e316c8be593|VRCDB|Unknown|https://api.vrchat.cloud/api/1/image/file_8faa20be-0d96-445a-8a60-37db51d7e0d5/1/256
 Yamakaze Succubus|4ng4rp3|usr_28241689-f960-4bbe-a97b-d6c1633d2c56|avtr_8684f313-f11e-4dc0-b319-be2c8a3d4c53|VRCNDb|PC|
